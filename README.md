@@ -21,3 +21,5 @@ Proyecto correspondiente a la Tarea Complementaria de Aprendizaje No Supervisado
     └── 05_dbscan_pca.png                       # Clusters y anomalías DBSCAN en PCA 2D
 ├── requirements.txt                        # Dependencias del proyecto
 └── README.md
+```
+**Link del Video:** https://drive.google.com/drive/folders/1SZDqNr0m-hOiNfAMO20Y2wxNfUSQzMCo?usp=sharing
