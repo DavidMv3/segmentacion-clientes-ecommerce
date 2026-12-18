@@ -13,10 +13,11 @@ Proyecto correspondiente a la Tarea Complementaria de Aprendizaje No Supervisado
 ```text
 ├── segmentacion_clientes_ecommerce.ipynb   # Notebook completo ejecutable en Colab/Jupyter
 ├── clientes_ecommerce.csv                  # Dataset (515 clientes, sin nulos ni duplicados)
-├── 01_pairplot.png                         # Matriz de dispersión (EDA)
-├── 02_codo_y_silhouette.png                # Curva del codo y Silhouette Score (k=2..12)
-├── 03_heatmap_centroides.png               # Heatmap de centroides en escala original (k=4)
-├── 04_kmeans_pca.png                       # Clusters K-Means proyectados en PCA 2D
-├── 05_dbscan_pca.png                       # Clusters y anomalías DBSCAN en PCA 2D
+├── Imagenes_Resultados
+    └── 01_pairplot.png                         # Matriz de dispersión (EDA)
+    └── 02_codo_y_silhouette.png                # Curva del codo y Silhouette Score (k=2..12)
+    └── 03_heatmap_centroides.png               # Heatmap de centroides en escala original (k=4)
+    └── 04_kmeans_pca.png                       # Clusters K-Means proyectados en PCA 2D
+    └── 05_dbscan_pca.png                       # Clusters y anomalías DBSCAN en PCA 2D
 ├── requirements.txt                        # Dependencias del proyecto
 └── README.md
